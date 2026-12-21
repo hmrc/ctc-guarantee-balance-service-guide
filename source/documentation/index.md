@@ -4,8 +4,6 @@ weight: 1
 description: Software developers, designers, product owners or business analysts. Check a trader's guarantee balance.
 ---
 
-# CTC Guarantee Balance API service guide
-
 Learn how to use [CTC Guarantee Balance API v2.0](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-guarantee-balance/2.0) with your software.
 
 ## API overview
