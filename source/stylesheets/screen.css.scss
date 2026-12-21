@@ -1,5 +1,9 @@
 @import "govuk_tech_docs";
 
+// govuk_tech_docs does not include the notification banner component,
+// which the API guidance migration banner partial relies on.
+@import "govuk/components/notification-banner/index";
+
 .video {
     border: 1px solid #0b0c0c;
     width: 560px;
